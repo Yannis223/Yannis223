@@ -1,6 +1,8 @@
 ### ***ML & AI Student, Greece***
 
 [![linkedin](https://img.icons8.com/color/48/000000/linkedin.png)](YOUR_LINKEDIN_URL)
+<br/>
+**My Portfolio:** [https://yannis223.github.io](https://yannis223.github.io)
 
 ---
 
