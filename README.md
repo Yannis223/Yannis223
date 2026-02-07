@@ -15,6 +15,7 @@
 * Python
 * C ++
 * Java
+* HTML/CSS/JS
 
 
 ## Tools
